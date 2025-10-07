@@ -1,0 +1,33 @@
+============================================
+HOW TO PUSH THIS PROJECT TO GITHUB
+============================================
+
+Your project is ready to push! Follow these steps:
+
+OPTION 1: Using GitHub Website (Easiest)
+-----------------------------------------
+1. Go to https://github.com/new
+2. Create a new repository (name it: softwareConstruction)
+3. DO NOT initialize with README (we already have one)
+4. Copy the repository URL (e.g., https://github.com/YOUR_USERNAME/softwareConstruction.git)
+5. Run these commands in PyCharm Terminal:
+
+   git remote add origin https://github.com/YOUR_USERNAME/softwareConstruction.git
+   git push -u origin main
+
+OPTION 2: Using PyCharm's GitHub Integration
+---------------------------------------------
+1. In PyCharm: Git → GitHub → Share Project on GitHub
+2. Enter repository name: softwareConstruction
+3. Click "Share"
+4. PyCharm will automatically push everything
+
+============================================
+Your project structure:
+- firstRepo.py (your Python script)
+- README.md (project documentation)
+- .gitignore (ignores unnecessary files)
+
+Status: Ready to push! ✓
+============================================
+
